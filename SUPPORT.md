@@ -11,13 +11,10 @@ start by posting a question to the mailing list. This is the place for question 
 
 ## How to report a bug or request an enhancement
 
-```gfm
-TODO : Replace the following once defined.
-* _provide issue tracker_
-* To submit an issue: https://github.com/varen-project/issues ??
-```
+* Browse existing issues: https://github.com/varen-project/varen/issues
+* Submit a bug report or enhancement request: https://github.com/varen-project/varen/issues/new/choose
 
-VAREN manages bug and enhancement using it's [issue tracker]. The issue template will guide you on making an effective report.
+VAREN manages bugs and enhancement requests using its [issue tracker](https://github.com/varen-project/varen/issues). The issue template will guide you in making an effective report.
 
 ## How to report a security vulnerability
 

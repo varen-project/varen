@@ -1,21 +1,8 @@
 <p align="center">
-  <img src="./tsc/artwork/icon/varen-icon-color.png" alt="Varen logo" style="width: 40%; height: auto;"/>
+  <img src="https://raw.githubusercontent.com/lf-energy/artwork/main/projects/varen/horizontal/color/varen-horizontal-color.png" onerror="this.onerror=null;this.src='./tsc/artwork/icon/varen-icon-color.png';" alt="Varen logo" style="width: 40%; height: auto;"/>
   <br/>
 </p>
-<p align="center" style="font-size: 25px;">
-    <b>Varen</b>
 </p>
-
-```gfm
-# TODO : insert project logo - replace the below logo location with the location of your logo
-![](https://github.com/lf-energy/artwork/tree/main/projects/varen-project/icon/color/varen-icon-color.svg)
-```
-
-```gfm
-# TODO : Add badges that point to your LICENSE, CII status, and build environment (if it exists). Check out other badges to add at https://shields.io/
-![GitHub](https://img.shields.io/github/license/lfenergy/PROJECT NAME)
-[![CII Best Practices](https://bestpractices.coreinfrastructure.org/projects/CII ID/badge)](https://bestpractices.coreinfrastructure.org/projects/CII ID)
-```
 
 # VAREN : Vegetation and Asset Recognition of Electrical Network
 
@@ -221,7 +208,7 @@ We welcome contributions! To contribute:
 All contributions must comply with the MPL-2.0 license. See [CONTRIBUTING.md](CONTRIBUTING.md) for the full contribution process, roles, and coding style guidelines.
 
 ## Governance
-PROJECT NAME is a project hosted by the [LF Energy Foundation](https://lfenergy.org). This project's technical charter is located in [CHARTER.md](tsc/CHARTER.md) and has established it's own processes for managing day-to-day processes in the project at [GOVERNANCE.md](GOVERNANCE.md).
+VAREN is a project hosted by the [LF Energy Foundation](https://lfenergy.org). This project's technical charter is located in [CHARTER.md](tsc/CHARTER.md) and has established it's own processes for managing day-to-day processes in the project at [GOVERNANCE.md](GOVERNANCE.md).
 
 ## Meetings
 
@@ -231,23 +218,15 @@ TSC meeting schedule and joining instructions are documented in [GOVERNANCE.md](
 
 You can connect with the community in a variety of ways — see [SUPPORT.md](SUPPORT.md) for the full list of options, including how to ask for help and how to reach the project leads.
 
-```gfm
-TODO : Once VAREN is created, place valid urls.
-- [LINK TO MAILING LIST](https://lists.lfenergy.org/g/varen-discussion)
-- [#VAREN channel on LF Energy Slack](https://slack.lfenergy.org)
-```
+
 
 ## Reporting Issues
-To report a problem, you can open an [issue](https://github.com/varen-project/issues) in repository against a specific workflow. If the issue is sensitive in nature or a security related issue, please do not report in the issue tracker but instead follow the private disclosure process described in [SECURITY.md](SECURITY.md).
-
-```gfm
-TODO : Once VAREN is created, place valid urls.
-- [issue](https://github.com/varen-project/issues)
-```
+To report a problem, you can open an [issue](https://github.com/varen-project/varen/issues) in repository against a specific workflow. If the issue is sensitive in nature or a security related issue, please do not report in the issue tracker but instead follow the private disclosure process described in [SECURITY.md](SECURITY.md).
 
 ## Additional Sample Datasets
 
 Additional real-world LAZ examples are available in the Releases section [GitHub Releases page](https://github.com/varen-project/varen/releases) under : 
+
 
 - VAREN Sample Span Dataset v1
 
